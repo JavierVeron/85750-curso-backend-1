@@ -211,9 +211,3 @@ const cupon = (codigo) => {
 
 console.log(cupon("QWERTY"));
 console.log(cupon("CUPON10"));
-
-
-
-
-
-
