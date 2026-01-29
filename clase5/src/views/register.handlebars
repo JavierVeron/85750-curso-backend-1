@@ -1,0 +1,27 @@
+<div class="container my-5">
+    <div class="row">
+        <div class="col-md-6 offset-md-3">
+            <h1 class="fw-bold">Agregar nuevo Usuario</h1>
+            <form>
+                <div class="mb-3">
+                    <label class="form-label">Nombre</label>
+                    <input type="text" class="form-control" id="nombre" name="nombre" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Correo</label>
+                    <input type="text" class="form-control" id="correo" name="correo" />
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Password</label>
+                    <input type="password" class="form-control" id="contrasena" nane="contrasena">
+                </div>
+                <button type="button" class="btn btn-primary" onclick="enviarForm()">Enviar</button>
+            </form>
+        </div>
+    </div>
+     <div class="row my-5">
+        <div id="resultado" class="col-md-6 offset-md-3"></div>
+    </div>
+</div>
+
+<script src="../js/form.js"></script>
