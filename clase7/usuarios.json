@@ -1,0 +1,17 @@
+[
+    {
+        "nombre":"Lucas",
+        "apellido":"Olivera",
+        "email":"lucas.olivera@gmail.com"
+    },
+    {
+        "nombre":"Federico",
+        "apellido":"Bustos",
+        "email":"federico.bustos@gmail.com"
+    },
+    {
+        "nombre":"Maria",
+        "apellido":"Damiani",
+        "email":"maria.damiani@gmail.com"
+    }
+]
